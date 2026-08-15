@@ -1,4 +1,4 @@
-#Proje to Acessibilidade Web com VLibras
+# Projeto Acessibilidade Web com VLibras
 
 Este repositório contém uma página web simples e responsiva desenvolvida com o objetivo de demonstrar a prática de estruturação web, estilização CSS e a integração do widget do **VLibras** para promover a acessibilidade digital.
 
