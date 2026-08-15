@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+header {
+    border-bottom: 2px solid #5a3d9e;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #5a3d9e;
+    margin: 0 0 10px 0;
+    font-size: 24px;
+}
+
+.student p {
+    margin: 4px 0;
+    color: #555;
+}
+
+.section {
+    margin-bottom: 20px;
+}
+
+.section h2 {
+    color: #5a3d9e;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.section h3 {
+    font-style: italic;
+    font-weight: normal;
+    font-size: 16px;
+    margin: 10px 0;
+    color: #444;
+}
+
+p {
+    line-height: 1.6;
+    margin: 8px 0;
+}
