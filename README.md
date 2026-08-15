@@ -1,10 +1,10 @@
-# ♿ Projeto Acessibilidade Web com VLibras
+#Proje to Acessibilidade Web com VLibras
 
 Este repositório contém uma página web simples e responsiva desenvolvida com o objetivo de demonstrar a prática de estruturação web, estilização CSS e a integração do widget do **VLibras** para promover a acessibilidade digital.
 
 ---
 
-## 👩‍🎓 Informações do Projeto
+## Informações do Projeto
 
 * **Aluna:** Beatriz
 * **Instituição:** SENAI — Mogi das Cruzes
@@ -12,7 +12,7 @@ Este repositório contém uma página web simples e responsiva desenvolvida com 
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * **HTML5:** Estruturação semântica do conteúdo da página (`<main>`, `<header>`, `<section>`).
 * **CSS3:** Estilização externa em arquivo dedicado (`style.css`), com paleta visual em tons de roxo e layout centralizado.
@@ -20,7 +20,7 @@ Este repositório contém uma página web simples e responsiva desenvolvida com 
 
 ---
 
-## 📖 Conteúdo da Página
+## Conteúdo da Página
 
 1. **Identificação:** Dados da estudante e da instituição de ensino.
 2. **Trecho Literário:** Citação acadêmica (Silva e De la Rue, 2015) ressaltando o conceito e a importância da acessibilidade no ambiente digital.
@@ -28,7 +28,7 @@ Este repositório contém uma página web simples e responsiva desenvolvida com 
 
 ---
 
-## 📂 Estrutura de Arquivos
+## Estrutura de Arquivos
 
 ```text
 ├── index.html   # Estrutura principal e script do VLibras
